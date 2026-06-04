@@ -1,0 +1,20 @@
+4 layers 
+
+UI
+=>Pages
+=>component
+
+
+Hook => for managing state and api layers
+hooks
+
+State=> data store(on frontend)
+auth.context.jsx
+interview.context.jsx
+
+
+Api=> for communication with backend
+=>services
+  =>auth.api.js
+
+
